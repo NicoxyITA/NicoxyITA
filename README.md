@@ -1,4 +1,4 @@
-# Hi there, I'm Nicolò Antonio Petruzzella 
+# Deh sono Nicolò Antonio Petruzzella 
 ### Junior Software Developer & AI Engineer | 📍 Bari / Molfetta, Italy
 
 Diplomato presso l'**ITS Apulia Digital Maker** (Developer 4.0) con esperienza in **R&D su Deep Learning e Medical Imaging (Lutech)**. Sviluppo applicazioni **Full-Stack Web & Mobile**, pipeline di **Intelligenza Artificiale in Python/PyTorch** e sistemi di **automazione Cloud**.
